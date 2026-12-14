@@ -51,6 +51,57 @@ zcat gene2ensembl.gz | awk -F'\t' '$1==9606{print $3"\t"$2}' | sort -u \
   | awk -F'\t' '{c[$1]++} END{for(k in c) if(c[k]>1) print c[k]"\t"k}' | sort -rn
 ```
 
+## Cytogenetic Location
+
+Standardized method of communicating genomic position on a large scale, providing an "address" of gene or DNA sequence
+* Identified by the banding pattern (light & dark bands) when chromosomes are stained, e.g. G-banding w/ Giemsa
+* Lower resolution than molecular location on DNA sequence
+
+<!-- TODO image (PDF p.24): cytogenetic banding nomenclature, chromosome 3 (3p22, 3p22.1, 3p21) -->
+
+**Address** -
+* Chromosome Number (1-22, X, Y)
+* Arm
+  * p, "petit" - shorter
+  * q, "queue" - longer
+* Region
+* Band Number
+* Sub-band (after the decimal, e.g. 3p22.1)
+
+## Gene Naming
+
+**CDS** - coding region of a gene
+
+**Canonical Transcript** - Longest coding region of a gene, or longest cDNA if no part of the transcript codes for a protein
+* NOTE - this is Ensembl's legacy definition; for human, Ensembl now uses the MANE Select transcript as canonical where one exists
+
+### RefSeq
+
+* Name is not a unique identifier
+  * Pseudogenes & genes in PAR regions may have a suffix that distinguishes their ID, but their NAME is the same
+    * E.g. SHOX
+
+**Other**
+* Genes can have a `.2` suffix, which is used by NCBI for genes shared between the X & Y chromosomes (PAR). The gene on chrX will not have the suffix and the gene on chrY will
+  * Ensembl/GENCODE handled this w/ a `_PAR_Y` suffix on the chrY gene ID (e.g. `ENSG..._PAR_Y`) in older releases
+* e.g.
+
+| #hgnc | ensembl_geneId | chr | start | end | canonical_refseq | canonical_ensembl |
+|---|---|---|---|---|---|---|
+| AKAP17A | ENSG00000197976 | X | 1591603 | 1602520 | NM_005088.3 | ENST00000313871 |
+| AKAP17A.2 | - | Y | 1591603 | 1602520 | NM_005088.3.2 | - |
+
+## Variant Normalization
+
+[REF](https://genome.sph.umich.edu/wiki/Variant_Normalization)
+
+<!-- TODO image (PDF p.9): CA STR deletion represented 5 ways (not left aligned, not parsimonious, normalized), from the umich wiki above -->
+
+**DEFINITIONS**
+* **Normalized** - variant that is parsimonious and left-aligned
+* **Parsimony** - represented in as few nucleotides as possible without any allele having length 0
+* **Left Alignment** - it is no longer possible to shift its position to the left while keeping the length of all its alleles constant
+
 ## Notes
 
 [Variant Naming](https://genome.sph.umich.edu/wiki/Variant_Normalization) - left-aligned & parsimonious
