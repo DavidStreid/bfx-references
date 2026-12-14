@@ -33,10 +33,15 @@ draft: false
 
 *Source: [Gene Ontology documentation](https://geneontology.org/docs/ontology-documentation/)*
 
-## OMIM
-- **What:** Catalog of human genes and genetic phenotypes
-- **Link:** https://omim.org
-- **Access:** Registration required
-  - `mim2gene.txt` is freely downloadable
-  - `genemap2.txt` and the REST API need a free API key from https://omim.org/downloads
+## Sequence Ontology (SO)
 
+**Definition**: Terminology to describe the disposition of genetic sequence locations to be involved with biological processes, e.g. `binding_site`, `exon`
+* Started by Gene Ontology Consortium
+* [Browser](http://www.sequenceontology.org/browser/obob.cgi)
+* Features
+  * Annotation of nucleic acid sequence
+  * DB representation
+
+![Ensembl variant consequences](http://useast.ensembl.org/info/genome/variation/prediction/consequences.svg)
+
+*Source: [Ensembl](https://useast.ensembl.org/info/genome/variation/prediction/predicted_data.html)*
