@@ -92,7 +92,7 @@ File containing records for all genomic sites whether or not that site is a vari
 * Why? Allows joint analysis of a cohort
   * E.g.
     * 1000 Genomes project, and then one more sample is added
-    * Cohort of mother, father, and proband
+    * Cohort of mother, father, and child
 * Advantages
   * Allows for joint analysis of a cohort
     * Different from all-sites VCF in that it uses HaplotypeCaller's built-in reference model to estimate confidence of a variant (e.g. being homozygous-reference)
