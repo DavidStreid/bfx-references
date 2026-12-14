@@ -38,6 +38,14 @@ E.g. What are the coordinates of exon 1 on the NM_004009.3 transcript?
                              Full Exon 1 (280 bp)
 ```
 
+**NOTES**
+* Exon1 - CDS
+  * Exon 1 on a transcript will almost always contain the 5' UTR region
+  * c.1 is not Exon 1 Start: c.1 refers strictly to the A of the ATG start codon
+* Strandedness
+  * (+) increasing genomic coordinates, left-to-right
+  * (-) decreasing genomic coordinates, right-to-left
+
 ## Other Helpful Sites
 * [GeneBe](https://genebe.net/gene/hg38/DMD)
 * [Franklin (Qiagen)](https://franklin.genoox.com/clinical-db/home) - Variant Locator
