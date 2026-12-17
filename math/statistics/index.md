@@ -1,9 +1,6 @@
-# Statistics
+# Interesting Statistics
 
-## Interesting Statistics
-
-### Coverage
-* Uniform coverage is very important for determining CNVs - i.e. noise could be considered a variant
+## Variants
 
 ### HET/ALT Ratio
 
@@ -13,7 +10,19 @@
   * Why - at a parent's HET site the child inherits either allele w/ 50% probability, so ~half of those sites are HET in the child and ~half are REF or HOM (depending on the other parent). See [MCC](../../ngs/variant_calling/#mcc---maternal-contamination)
   * NON-HET = (REF + HOM) / (REF + HET + HOM)
 
-## Calculating Read Depth and Read Count
+
+### GWAS
+
+Most disease-associated variants in GWAS are in noncoding regions (Reference: [Beyond GWASs: Illuminating the Dark Road from Association to Function](https://pmc.ncbi.nlm.nih.gov/articles/PMC3824120/))
+
+
+## Coverage
+
+### Coverage Signal
+
+* Uniform coverage is very important for determining CNVs - i.e. noise could be considered a variant
+
+### Calculating Read Depth and Read Count
 
 This may seem simple, but to illustrate reads required to achieve certain depth - 
 
