@@ -4,7 +4,7 @@
 
 ### HET/ALT Ratio
 
-* ~4-5 million variants (vs. reference) per genome typically ([1000 Genomes](https://www.nature.com/articles/nature15393))
+* Approximately 4-5 million variants (vs. reference) per genome typically ([1000 Genomes](https://www.nature.com/articles/nature15393))
 * The HET/HOM-ALT ratio is ~1.5-2.0 (varies by ancestry; higher in African populations)
 * The proportion of NON-HET of child for either Mom or Dad's sites of HET is ~0.5
   * Why - at a parent's HET site the child inherits either allele w/ 50% probability, so ~half of those sites are HET in the child and ~half are REF or HOM (depending on the other parent). See [MCC](../../ngs/variant_calling/#mcc---maternal-contamination)
